@@ -1,0 +1,7 @@
+name: tsx
+description: A minimal AWS TypeScript Pulumi program
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+    nodeargs: "--import tsx"

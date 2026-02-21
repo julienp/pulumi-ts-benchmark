@@ -1,0 +1,14 @@
+{
+  "name": "tsx",
+  "main": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^7.0.0",
+    "@pulumi/awsx": "^3.0.0",
+    "@pulumi/pulumi": "^3.113.0"
+  }
+}
